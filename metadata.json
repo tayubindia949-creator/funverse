@@ -1,0 +1,6 @@
+{
+  "name": "FUNVERSE",
+  "description": "FUNVERSE – Entertainment for Everyone: international animated streaming platform with Media3 ExoPlayer, offline bundled cartoons, and multilingual support in English, Hindi, and Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

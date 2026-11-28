@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="funverse_bg">#FF08091A</color>
+    <color name="funverse_surface">#FF11132B</color>
+    <color name="funverse_purple">#FF8B5CF6</color>
+    <color name="funverse_blue">#FF3B82F6</color>
+    <color name="funverse_gold">#FFF59E0B</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">FUNVERSE</string>
+    <string name="app_tagline">ترفيه للجميع</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_offline">دون إنترنت</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Status & Badges -->
+    <string name="badge_offline_ready">مدمج دون إنترنت</string>
+    <string name="badge_downloaded">تم التنزيل</string>
+    <string name="badge_online_stream">بث عبر الإنترنت</string>
+    <string name="badge_media_pending">الوسائط قيد الإنتاج</string>
+    <string name="badge_new">جديد</string>
+    <string name="status_offline_banner">أنت غير متصل بالإنترنت. الحلقات المدمجة والمنزّلة جاهزة للتشغيل.</string>
+    <string name="status_online_banner">متصل — بث MP4 وHLS وDASH عبر الإنترنت جاهز</string>
+
+    <!-- Home Sections -->
+    <string name="section_featured">أعمال أصلية مميزة</string>
+    <string name="section_continue_watching">متابعة المشاهدة</string>
+    <string name="section_popular">القصص الشائعة</string>
+    <string name="section_new_episodes">حلقات جديدة</string>
+    <string name="section_categories">تصفح الفئات</string>
+    <string name="action_watch_now">شاهد الآن</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_view_all">عرض الكل</string>
+    <string name="action_preview_info">تفاصيل الإنتاج</string>
+
+    <!-- Categories -->
+    <string name="cat_all">الكل</string>
+    <string name="cat_adventure">مغامرة</string>
+    <string name="cat_comedy">كوميديا</string>
+    <string name="cat_fantasy">خيال</string>
+    <string name="cat_mystery">غموض</string>
+    <string name="cat_family">عائلي</string>
+    <string name="cat_educational">تعليمي</string>
+
+    <!-- Library & Stream Launcher -->
+    <string name="search_hint">ابحث عن القصص، الشخصيات، المواضيع…</string>
+    <string name="filter_ready_only">الجاهز للتشغيل فقط</string>
+    <string name="btn_open_stream_url">تشغيل رابط MP4 / HLS / DASH</string>
+    <string name="stream_dialog_title">فتح بث فيديو عبر الشبكة</string>
+    <string name="stream_dialog_subtitle">يدعم بث MP4 وHLS (.m3u8) وDASH (.mpd) مع صوت متزامن.</string>
+    <string name="stream_url_label">رابط البث (https://…)</string>
+    <string name="stream_title_label">عنوان مخصص (اختياري)</string>
+    <string name="stream_play_action">تشغيل البث</string>
+    <string name="stream_invalid_url">يرجى إدخال رابط بث صالح يبدأ بـ http(s)://</string>
+    <string name="empty_library_title">لا توجد حلقات مطابقة</string>
+    <string name="empty_library_body">جرّب مسح البحث أو تغيير فلاتر الفئة.</string>
+
+    <!-- Player -->
+    <string name="player_loading">جارٍ تحميل الفيديو والصوت…</string>
+    <string name="player_error_title">خطأ في التشغيل</string>
+    <string name="player_error_offline">تعذر الوصول إلى البث دون إنترنت. شغّل الحلقات المدمجة أو أعد الاتصال.</string>
+    <string name="player_retry">إعادة المحاولة</string>
+    <string name="player_go_offline">مشاهدة الحلقات المدمجة</string>
+    <string name="player_subtitles">الترجمة</string>
+    <string name="player_audio_tracks">مسار الصوت</string>
+    <string name="player_speed">السرعة</string>
+    <string name="player_volume">مستوى الصوت</string>
+    <string name="player_fullscreen">ملء الشاشة</string>
+    <string name="player_exit_fullscreen">إنهاء ملء الشاشة</string>
+    <string name="player_next_episode_in">الحلقة التالية خلال %1$d ث</string>
+    <string name="player_play_next_now">تشغيل التالية</string>
+    <string name="player_cancel_next">إلغاء</string>
+    <string name="player_sub_off">إيقاف</string>
+    <string name="player_back">رجوع</string>
+    <string name="player_rewind_10">ترجيع 10 ثوانٍ</string>
+    <string name="player_forward_10">تقديم 10 ثوانٍ</string>
+    <string name="player_play_pause">تشغيل أو إيقاف مؤقت</string>
+    <string name="player_no_audio_tracks">المسار الصوتي الافتراضي نشط</string>
+
+    <!-- Offline & Downloads -->
+    <string name="offline_title">الخزنة دون إنترنت</string>
+    <string name="offline_storage_available">%1$s مساحة فارغة على الجهاز</string>
+    <string name="offline_storage_used">مساحة FUNVERSE المؤقتة: %1$s</string>
+    <string name="offline_bundled_header">مدمجة مع التطبيق (دائماً دون إنترنت)</string>
+    <string name="offline_downloaded_header">البثوث المنزّلة</string>
+    <string name="offline_no_downloads">لا توجد بثوث منزّلة بعد. الحلقات الأصلية المدمجة أعلاه تعمل دائماً دون إنترنت.</string>
+    <string name="action_download">تنزيل</string>
+    <string name="action_downloading">جارٍ التنزيل %1$d%%</string>
+    <string name="action_delete_download">إزالة</string>
+    <string name="offline_download_unavailable">الحلقات المدمجة مخزنة بالفعل داخل التطبيق.</string>
+
+    <!-- Favorites & History -->
+    <string name="favorites_title">المفضلة والسجل</string>
+    <string name="tab_favorites">المفضلة</string>
+    <string name="tab_history">سجل المشاهدة</string>
+    <string name="empty_favorites_title">لا توجد مفضلات بعد</string>
+    <string name="empty_favorites_body">اضغط على أيقونة القلب لحفظ أي قصة رسوم متحركة هنا.</string>
+    <string name="empty_history_title">لا يوجد سجل مشاهدة بعد</string>
+    <string name="empty_history_body">ابدأ مشاهدة أي حلقة وسيتم حفظ موضع التشغيل تلقائياً.</string>
+    <string name="action_clear_history">مسح السجل</string>
+
+    <!-- Pending Asset Dialog -->
+    <string name="pending_dialog_title">ملف الإنتاج قيد الانتظار</string>
+    <string name="pending_dialog_body">بيانات هذه الحلقة القادمة جاهزة، لكن ملف الفيديو والصوت (%1$s) لم يتم إنتاجه أو دمجه بعد.</string>
+    <string name="pending_dialog_close">حسناً</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिन्दी (Hindi)</string>
+    <string name="lang_arabic">العربية (Arabic)</string>
+    <string name="settings_playback">تفضيلات التشغيل</string>
+    <string name="settings_autoplay_next">تشغيل الحلقة التالية تلقائياً</string>
+    <string name="settings_default_subtitles">لغة الترجمة الافتراضية</string>
+    <string name="settings_kids_safe">الوضع العائلي الآمن</string>
+    <string name="settings_kids_safe_desc">إبراز القصص التعليمية والعائلية أولاً</string>
+    <string name="settings_media_inventory">حالة ملفات الوسائط</string>
+    <string name="settings_media_inventory_desc">عرض الحلقات المدمجة القابلة للتشغيل مقابل الملفات قيد الإنتاج</string>
+    <string name="settings_about_title">حول FUNVERSE</string>
+    <string name="settings_about_body">ترفيه رسوم متحركة أصلي لجميع الأعمار مدعوم بـ Media3 ExoPlayer وRoom وJetpack Compose.</string>
+</resources>

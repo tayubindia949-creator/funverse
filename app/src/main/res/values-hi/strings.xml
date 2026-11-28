@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">FUNVERSE</string>
+    <string name="app_tagline">सभी के लिए मनोरंजन</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_library">लाइब्रेरी</string>
+    <string name="nav_offline">ऑफ़लाइन</string>
+    <string name="nav_favorites">पसंदीदा</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- Status & Badges -->
+    <string name="badge_offline_ready">ऐप में उपलब्ध</string>
+    <string name="badge_downloaded">डाउनलोड किया गया</string>
+    <string name="badge_online_stream">ऑनलाइन स्ट्रीम</string>
+    <string name="badge_media_pending">मीडिया लंबित</string>
+    <string name="badge_new">नया</string>
+    <string name="status_offline_banner">आप ऑफ़लाइन हैं। बंडल किए गए और डाउनलोड किए गए एपिसोड अभी भी चल सकते हैं।</string>
+    <string name="status_online_banner">कनेक्टेड — ऑनलाइन MP4, HLS और DASH स्ट्रीमिंग तैयार है</string>
+
+    <!-- Home Sections -->
+    <string name="section_featured">विशेष मूल कहानियाँ</string>
+    <string name="section_continue_watching">देखना जारी रखें</string>
+    <string name="section_popular">लोकप्रिय कहानियाँ</string>
+    <string name="section_new_episodes">नए एपिसोड</string>
+    <string name="section_categories">श्रेणियाँ देखें</string>
+    <string name="action_watch_now">अभी देखें</string>
+    <string name="action_resume">जारी रखें</string>
+    <string name="action_view_all">सभी देखें</string>
+    <string name="action_preview_info">निर्माण जानकारी</string>
+
+    <!-- Categories -->
+    <string name="cat_all">सभी</string>
+    <string name="cat_adventure">रोमांच</string>
+    <string name="cat_comedy">कॉमेडी</string>
+    <string name="cat_fantasy">फंतासी</string>
+    <string name="cat_mystery">रहस्य</string>
+    <string name="cat_family">परिवार</string>
+    <string name="cat_educational">शैक्षिक</string>
+
+    <!-- Library & Stream Launcher -->
+    <string name="search_hint">कहानियाँ, पात्र, विषय खोजें…</string>
+    <string name="filter_ready_only">केवल चलने योग्य</string>
+    <string name="btn_open_stream_url">MP4 / HLS / DASH URL चलाएं</string>
+    <string name="stream_dialog_title">नेटवर्क वीडियो स्ट्रीम खोलें</string>
+    <string name="stream_dialog_subtitle">सिंक्रोनाइज़्ड ऑडियो के साथ होस्ट किए गए MP4, HLS (.m3u8), और DASH (.mpd) स्ट्रीम का समर्थन करता है।</string>
+    <string name="stream_url_label">स्ट्रीम URL (https://…)</string>
+    <string name="stream_title_label">कस्टम शीर्षक (वैकल्पिक)</string>
+    <string name="stream_play_action">स्ट्रीम चलाएं</string>
+    <string name="stream_invalid_url">कृपया एक मान्य http(s):// स्ट्रीम URL दर्ज करें।</string>
+    <string name="empty_library_title">कोई मेल खाने वाला एपिसोड नहीं</string>
+    <string name="empty_library_body">अपनी खोज साफ़ करें या श्रेणी फ़िल्टर बदलें।</string>
+
+    <!-- Player -->
+    <string name="player_loading">वीडियो और ऑडियो लोड हो रहा है…</string>
+    <string name="player_error_title">प्लेबैक त्रुटि</string>
+    <string name="player_error_offline">ऑफ़लाइन होने पर स्ट्रीम नहीं चल सकती। बंडल किए गए ऑफ़लाइन एपिसोड चलाएं या इंटरनेट से जुड़ें।</string>
+    <string name="player_retry">पुनः प्रयास करें</string>
+    <string name="player_go_offline">ऑफ़लाइन एपिसोड देखें</string>
+    <string name="player_subtitles">सबटाइटल</string>
+    <string name="player_audio_tracks">ऑडियो ट्रैक</string>
+    <string name="player_speed">गति</string>
+    <string name="player_volume">आवाज़</string>
+    <string name="player_fullscreen">फ़ुलस्क्रीन</string>
+    <string name="player_exit_fullscreen">फ़ुलस्क्रीन बंद करें</string>
+    <string name="player_next_episode_in">अगला एपिसोड %1$d सेकंड में</string>
+    <string name="player_play_next_now">अगला चलाएं</string>
+    <string name="player_cancel_next">रद्द करें</string>
+    <string name="player_sub_off">बंद</string>
+    <string name="player_back">वापस</string>
+    <string name="player_rewind_10">10 सेकंड पीछे</string>
+    <string name="player_forward_10">10 सेकंड आगे</string>
+    <string name="player_play_pause">चलाएं या रोकें</string>
+    <string name="player_no_audio_tracks">डिफ़ॉल्ट ऑडियो ट्रैक सक्रिय</string>
+
+    <!-- Offline & Downloads -->
+    <string name="offline_title">ऑफ़लाइन वॉल्ट</string>
+    <string name="offline_storage_available">डिवाइस पर %1$s खाली</string>
+    <string name="offline_storage_used">FUNVERSE कैश: %1$s</string>
+    <string name="offline_bundled_header">ऐप में बंडल (हमेशा ऑफ़लाइन)</string>
+    <string name="offline_downloaded_header">डाउनलोड किए गए स्ट्रीम</string>
+    <string name="offline_no_downloads">अभी तक कोई ऑनलाइन स्ट्रीम डाउनलोड नहीं हुआ है। ऊपर बंडल किए गए मूल एपिसोड बिना इंटरनेट चलते हैं।</string>
+    <string name="action_download">डाउनलोड</string>
+    <string name="action_downloading">डाउनलोड हो रहा है %1$d%%</string>
+    <string name="action_delete_download">हटाएं</string>
+    <string name="offline_download_unavailable">बंडल किए गए ऑफ़लाइन एपिसोड पहले से ही ऐप में मौजूद हैं।</string>
+
+    <!-- Favorites & History -->
+    <string name="favorites_title">पसंदीदा और इतिहास</string>
+    <string name="tab_favorites">पसंदीदा</string>
+    <string name="tab_history">देखने का इतिहास</string>
+    <string name="empty_favorites_title">अभी कोई पसंदीदा नहीं</string>
+    <string name="empty_favorites_body">किसी भी कहानी को यहाँ सहेजने के लिए दिल के आइकन पर टैप करें।</string>
+    <string name="empty_history_title">अभी कोई देखने का इतिहास नहीं</string>
+    <string name="empty_history_body">कोई एपिसोड देखना शुरू करें और आपकी प्रगति अपने आप सहेजी जाएगी।</string>
+    <string name="action_clear_history">इतिहास साफ़ करें</string>
+
+    <!-- Pending Asset Dialog -->
+    <string name="pending_dialog_title">प्रोडक्शन एसेट लंबित है</string>
+    <string name="pending_dialog_body">इस आगामी मूल एपिसोड की जानकारी तैयार है, लेकिन इसका वीडियो और ऑडियो एसेट (%1$s) अभी तक बनाया या बंडल नहीं किया गया है।</string>
+    <string name="pending_dialog_close">समझ गया</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_language">ऐप की भाषा</string>
+    <string name="lang_english">English</string>
+    <string name="lang_hindi">हिन्दी (Hindi)</string>
+    <string name="lang_arabic">العربية (Arabic)</string>
+    <string name="settings_playback">प्लेबैक प्राथमिकताएँ</string>
+    <string name="settings_autoplay_next">अगला एपिसोड अपने आप चलाएं</string>
+    <string name="settings_default_subtitles">डिफ़ॉल्ट सबटाइटल भाषा</string>
+    <string name="settings_kids_safe">पारिवारिक सुरक्षित मोड</string>
+    <string name="settings_kids_safe_desc">सभी उम्र और शैक्षिक कहानियों को पहले दिखाएं</string>
+    <string name="settings_media_inventory">मीडिया एसेट स्थिति</string>
+    <string name="settings_media_inventory_desc">बंडल किए गए और लंबित एसेट की सूची देखें</string>
+    <string name="settings_about_title">FUNVERSE के बारे में</string>
+    <string name="settings_about_body">Media3 ExoPlayer, Room और Jetpack Compose द्वारा संचालित सभी उम्र के लिए मूल एनिमेटेड मनोरंजन।</string>
+</resources>
